@@ -1,0 +1,21 @@
+2026-06-08 20:22:46 [INFO] db: SQLiteDB инициализирована: /sessions/sharp-exciting-darwin/tmp/tmpok5tslxi.db
+2026-06-08 20:22:46 [INFO] db: Добавлен клиент id=1 name=Мария
+2026-06-08 20:22:46 [INFO] db: Обновлён клиент id=1
+2026-06-08 20:22:46 [INFO] db: Добавлен заказ id=1 customer_id=1
+2026-06-08 20:22:55 [INFO] export: Экспорт JSON: 2 заказов → /sessions/sharp-exciting-darwin/tmp/tmp4b515ic5.json
+2026-06-08 20:22:55 [INFO] export: Импорт JSON: 2 заказов из /sessions/sharp-exciting-darwin/tmp/tmp4b515ic5.json
+2026-06-08 20:22:55 [INFO] export: Экспорт XML: 2 заказов → /sessions/sharp-exciting-darwin/tmp/tmpx643lath.xml
+2026-06-08 20:22:55 [INFO] export: Импорт XML: 2 заказов из /sessions/sharp-exciting-darwin/tmp/tmpx643lath.xml
+2026-06-08 20:22:55 [INFO] export: Экспорт JSON: 2 заказов → /sessions/sharp-exciting-darwin/tmp/tmprsjgob8x.json
+2026-06-08 20:22:55 [INFO] export: Импорт JSON: 2 заказов из /sessions/sharp-exciting-darwin/tmp/tmprsjgob8x.json
+2026-06-08 20:23:09 [INFO] db: SQLiteDB инициализирована: /sessions/sharp-exciting-darwin/tmp/tmp56bjx2im.db
+2026-06-08 20:23:09 [INFO] db: Добавлен клиент id=1 name=Тест Тестов
+2026-06-08 20:23:09 [INFO] db: Добавлен заказ id=1 customer_id=1
+2026-06-08 20:23:09 [INFO] cli: Отчёт за период=month выполнен
+2026-06-09 00:28:07 [INFO] db: SQLiteDB инициализирована: /Users/vadimermolaev/Library/Application Support/Claude/local-agent-mode-sessions/a8592817-5de5-470a-ba36-8f511ce1d290/4b0ad409-c542-4d5a-9bb1-6bf5749ce155/local_5764c5cc-3f06-4f94-8c18-c4c3e6065942/outputs/delivery_system/data/delivery.db
+2026-06-09 00:32:21 [INFO] db: SQLiteDB инициализирована: /Users/vadimermolaev/Library/Application Support/Claude/local-agent-mode-sessions/a8592817-5de5-470a-ba36-8f511ce1d290/4b0ad409-c542-4d5a-9bb1-6bf5749ce155/local_5764c5cc-3f06-4f94-8c18-c4c3e6065942/outputs/delivery_system/data/delivery.db
+2026-06-09 00:32:53 [INFO] db: Добавлен клиент id=1 name=Вадим
+2026-06-09 00:33:24 [INFO] db: Добавлен заказ id=1 customer_id=1
+2026-06-09 00:33:24 [INFO] gui: GUI: добавлен заказ
+2026-06-09 00:33:31 [INFO] db: Обновлён заказ id=1
+2026-06-09 00:33:31 [INFO] gui: GUI: обновлён заказ id=1
